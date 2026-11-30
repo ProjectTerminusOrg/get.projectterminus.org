@@ -1,5 +1,5 @@
 {
-  "version": "0.40.1",
-  "url": "https://get.projectterminus.org/0.40.1/install.sh",
-  "script_sha256": "c7366e6d3b21b64402ad52c5cc06de325b247410f5ab03fb604c3e1ed272e002"
+  "version": "0.41.0",
+  "url": "https://get.projectterminus.org/0.41.0/install.sh",
+  "script_sha256": "6ada89e5c68600f13ec5be0d57ee9db988c1ad7aaf9beac6f348d71685c7d571"
 }
