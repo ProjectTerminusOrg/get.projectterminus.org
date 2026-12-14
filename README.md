@@ -6,6 +6,7 @@ compare that digest with this list, which does not come from any instance.
 
 | Version | SHA-256 of install.sh |
 | --- | --- |
+| 0.42.7 | `cd2244bec5eab3acfcda5b4671d5b7f630b2ec23600b0d89d2ae160b8f1e9e92` |
 | 0.42.3 | `4d951a0db48114dc1412624d9063ea6f9bfeca5f90fbda7d02ecaf51c9e5a8e9` |
 | 0.41.2 | `f80455d1ba98c62ed98045e17a03a355ba9aa769fe8268a30d0cb0d967481001` |
 | 0.41.0 | `6ada89e5c68600f13ec5be0d57ee9db988c1ad7aaf9beac6f348d71685c7d571` |
